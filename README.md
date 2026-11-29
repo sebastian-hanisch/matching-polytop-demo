@@ -1,7 +1,6 @@
 # Matching-Polytop: eine Familie von Ungleichungen genügt – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-matching-polytop-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-matching-polytop-demo.streamlit.app/)**
 
 Teil der „Konzepte“-Reihe „Fehlende Ungleichungen: Polyedrische Kombinatorik erklärt“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“.
 Die Demo [Totale Unimodularität](https://github.com/sebastian-hanisch/totale-unimodularitaet-demo) behandelt den bipartiten Fall: dort ist die Inzidenzmatrix total
