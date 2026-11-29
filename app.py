@@ -9,7 +9,11 @@ Lauffähig mit: streamlit run app.py
 
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
 import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import mpt_aufzaehlen as AZ
 import mpt_constants as C
 import mpt_dual as D
@@ -23,7 +27,7 @@ import mpt_visualization as V
 from mpt_layout import dunkles_design, kopf_css
 from mpt_rng import SplitMix64
 
-modul_frisch.aktualisieren(__file__)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Matching-Polytop – Sebastian Hanisch", layout="wide")
 

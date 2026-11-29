@@ -213,7 +213,7 @@ mindestens eine Menge mit Preis; von zusammen 975 solchen Mengen sind 39 keine F
 
 ## Tests
 
-`python -m pytest tests/ -q` (275 Tests, mit `pytest-xdist` und `-n 4` etwa eine Minute):
+`python -m pytest tests/ -q` (280 Tests, mit `pytest-xdist` und `-n 4` etwa eine Minute):
 
 * **Mini-Instanzen je Einheit** (`test_algorithm.py`, `test_trennung.py`), Randfälle (`test_edge_cases.py`).
 * **Orakel** (`test_oracle_matching_polytop.py`): Gomory-Hu gegen networkx; ungerade Schnitte (Schwelle 1 und 2) gegen das Aufzählen aller Schnitte; Padberg–Rao
